@@ -65,9 +65,7 @@
 
 # logo tiklanir(IOS)
 * "15" saniye bekle
-* Elementin yüklenmesini bekle "GratisIOS"
 * Elementine tıkla "GratisIOS"
-* "1" saniye bekle
 
 # kampanyalar tiklanir(IOS)
 * Elementin yüklenmesini bekle "kampanyalarIOS"
