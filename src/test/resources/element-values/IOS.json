@@ -21,10 +21,10 @@
     "iosType": "xpath"
   },
   {
-    "key": "markalarIOS",
+    "key": "GratisIOS",
     "androidValue": "",
     "androidType": "",
-    "iosValue": "//XCUIElementTypeButton[contains(@name, \"Markalar\")]",
+    "iosValue": "//XCUIElementTypeApplication[@name=\"Gratis\"]/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther",
     "iosType": "xpath"
   },
   {
